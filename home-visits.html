@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="no-js" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home visits | Asirah Ahmed Physiotherapy, Raslouw, Centurion</title>
+  <meta name="description" content="Physiotherapy sessions at home in Raslouw, Centurion and nearby suburbs. Check your area and see how home visits work.">
+  <meta name="theme-color" content="#1E5FA8">
+  <meta property="og:title" content="Home visits | Asirah Ahmed Physiotherapy">
+  <meta property="og:description" content="Physiotherapy at home in Raslouw, Centurion and nearby suburbs. Check your area.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages/map.css">
+  <link rel="stylesheet" href="assets/css/pages/home-visits.css">
+</head>
+<body data-page="home-visits">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+
+    <!-- HERO: a route line runs from the rooms to a line-drawn front door -->
+    <section class="hv-hero" aria-labelledby="hv-title">
+      <div class="wrap hv-hero-in">
+        <div class="hv-hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="services.html">Services</a><span aria-hidden="true">/</span><span aria-current="page">Home visits</span></nav>
+          <span class="tape teal">Visits in rooms &amp; home visits</span>
+          <h1 class="h1" id="hv-title">Physio that comes <em>home</em>.</h1>
+          <p class="lead">Sessions in the rooms in Raslouw, or at home when travelling is hard.</p>
+          <div class="row hv-hero-cta">
+            <a class="btn" href="book.html?type=home"><span data-ico="home"></span>Book a home visit</a>
+            <a class="btn btn-ghost" href="#check">Check your area</a>
+          </div>
+        </div>
+        <div class="hv-hero-art" aria-hidden="true">
+          <svg viewBox="0 0 560 460" class="hv-route">
+            <g class="hv-pin"><path d="M60 150 C 54 138 36 126 36 106 A24 24 0 0 1 84 106 C 84 126 66 138 60 150 Z"/><circle cx="60" cy="106" r="8"/></g>
+            <text class="hv-lbl mono" x="96" y="112">ROOMS</text>
+            <path class="hv-road" pathLength="1" d="M60 160 C 80 260 200 230 240 300 S 330 420 400 380 S 430 330 420 318"/>
+            <g class="hv-house">
+              <path pathLength="1" d="M330 300 L420 222 L510 300"/>
+              <path pathLength="1" d="M346 288 V400 H494 V288"/>
+              <path pathLength="1" d="M402 400 V344 H438 V400"/>
+              <path pathLength="1" d="M362 316 H392 V342 H362 Z"/>
+              <path pathLength="1" d="M448 316 H478 V342 H448 Z"/>
+              <path pathLength="1" d="M470 262 V230 H488 V277"/>
+            </g>
+            <g class="hv-mat"><rect x="356" y="408" width="128" height="20" rx="6"/><path d="M372 408v20M388 408v20M404 408v20M420 408v20M436 408v20M452 408v20M468 408v20"/></g>
+            <text class="hv-lbl mono" x="380" y="452">YOUR HOME</text>
+          </svg>
+          <span class="float-chip hv-chip"><i>✓</i>Raslouw &amp; nearby</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 1: map + suburb checker -->
+    <section class="section-tight hv-check" id="check" aria-labelledby="check-t">
+      <div class="wrap hv-check-grid">
+        <div class="hv-checker">
+          <p class="deg-num">045°</p>
+          <h2 class="h2" id="check-t">Do we visit <em>your</em> area?</h2>
+          <p class="lead">Type your suburb to check.</p>
+          <form class="hv-form" id="hv-form" novalidate role="search" aria-label="Suburb checker">
+            <div class="field">
+              <label for="hv-suburb">Your suburb</label>
+              <div class="hv-inrow">
+                <input class="input" id="hv-suburb" list="hv-areas" autocomplete="address-level3" placeholder="e.g. Rooihuiskraal" aria-describedby="hv-result">
+                <button class="btn btn-teal" type="submit">Check</button>
+              </div>
+              <datalist id="hv-areas"></datalist>
+            </div>
+          </form>
+          <div class="hv-result" id="hv-result" aria-live="polite"></div>
+          <details class="hv-areas-list">
+            <summary>See the suburbs we visit</summary>
+            <div class="hv-chips" id="hv-chips"></div>
+          </details>
+          <p class="form-note">Home-visit areas are confirmed by the practice. If yours isn't listed, it may still be possible.</p>
+        </div>
+        <div class="hv-map-wrap">
+          <div class="rmap-wrap" id="hv-map"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 2: how home visits work, plinth cards on a movement line -->
+    <section class="section hv-how" aria-labelledby="how-t">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="deg-num">090°</p>
+          <h2 class="h2" id="how-t">How home visits <em>work</em></h2>
+        </div>
+        <div class="hv-steps-wrap">
+          <svg class="hv-line mline" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 60 C 150 10 250 110 400 60 S 650 10 800 60 S 1050 110 1200 60"/></svg>
+          <ol class="hv-steps" id="hv-steps">
+            <li class="plinth"><span class="hv-n mono">01</span><span class="ico-badge" data-ico="calendar"></span><h3 class="h4">Book or WhatsApp</h3><p>Choose a home visit when you book and add your address, or send a WhatsApp.</p></li>
+            <li class="plinth"><span class="hv-n mono">02</span><span class="ico-badge" data-ico="whatsapp"></span><h3 class="h4">The practice confirms</h3><p>You'll get a message to confirm the time and that your area is covered.</p></li>
+            <li class="plinth tape-top"><span class="hv-n mono">03</span><span class="ico-badge" data-ico="home"></span><h3 class="h4">Asirah comes to you</h3><p>Wear comfortable clothes and clear a little floor space. Have any scans or letters nearby.</p></li>
+            <li class="plinth"><span class="hv-n mono">04</span><span class="ico-badge" data-ico="plan"></span><h3 class="h4">Your plan, at home</h3><p>Exercises fit into your own space, so they're easier to keep up between visits.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: who home visits suit -->
+    <section class="section-tight hv-who" aria-labelledby="who-t">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="deg-num">135°</p>
+          <h2 class="h2" id="who-t">Who home visits <em>suit</em></h2>
+        </div>
+        <ul class="hv-who-list" id="hv-who">
+          <li class="plinth"><span class="ico-badge" data-ico="crutch"></span><span class="tape flat">After surgery</span><p>When getting in and out of a car is still hard, rehab can start in your own home.</p><a class="link-arrow" href="rehab.html">Rehab &amp; injury prevention <span data-ico="arrow"></span></a></li>
+          <li class="plinth sun-top"><span class="ico-badge hv-sun" data-ico="babymat"></span><span class="tape sun flat">Families with little ones</span><p>Babies and young children are often most at ease at home, on their own mat.</p><a class="link-arrow" href="paediatrics.html">Paediatric physiotherapy <span data-ico="arrow"></span></a></li>
+          <li class="plinth"><span class="ico-badge" data-ico="home"></span><span class="tape teal flat">When travelling is hard</span><p>For anyone who finds the trip to the rooms tiring or difficult.</p><a class="link-arrow" href="services.html">All services <span data-ico="arrow"></span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SCENE 4: CTA, the band stretches -->
+    <section class="section-tight hv-cta" aria-labelledby="cta-t">
+      <div class="wrap">
+        <div class="hv-cta-card glass">
+          <div class="band hv-band" aria-hidden="true"><i></i></div>
+          <h2 class="h2" id="cta-t">Ready when <em>you</em> are.</h2>
+          <p class="lead">Book a home visit online, or WhatsApp <span class="mono">079 179 9676</span> to ask first.</p>
+          <div class="row">
+            <a class="btn" href="book.html?type=home"><span data-ico="calendar"></span>Book a home visit</a>
+            <a class="btn btn-ghost" id="hv-wa" target="_blank" rel="noopener"><span data-ico="whatsapp"></span>WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages/raslouw-map.js"></script>
+  <script src="assets/js/pages/home-visits.js"></script>
+</body>
+</html>

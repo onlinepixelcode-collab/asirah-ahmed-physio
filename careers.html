@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="no-js" data-theme="day" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Careers | Asirah Ahmed Physiotherapy</title>
+  <meta name="description" content="Register interest in locum physiotherapy or front-desk roles at Asirah Ahmed Physiotherapy, Raslouw, Centurion.">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#0B2226">
+  <meta property="og:title" content="Careers | Asirah Ahmed Physiotherapy">
+  <meta property="og:description" content="Register interest in locum physiotherapy or front-desk roles at Asirah Ahmed Physiotherapy, Raslouw, Centurion.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1665231795856-769fb08a90bc?auto=format&amp;fit=crop&amp;q=72&amp;w=1200&amp;h=630">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="careers">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="phero" data-photo="studio" aria-labelledby="h1">
+      <div class="wrap" data-enter>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Careers</span></nav>
+        <span class="eyebrow">Careers</span>
+        <h1 id="h1" class="h1" style="margin-top:20px;max-width:16ch">Work with <em>Asirah</em>.</h1>
+        <p class="lead">The practice occasionally looks for locum physiotherapists and front-desk help. Leave your details and the practice will be in touch when a role opens.</p>
+        <div class="row" style="margin-top:32px"><a class="btn btn-light" href="#apply">Send your details</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="apply" aria-labelledby="ap-h">
+      <div class="wrap split top">
+        <div><span class="eyebrow">Register interest</span><h2 id="ap-h" class="h2" style="margin:18px 0 20px">No open roles <em>right now</em>.</h2><p class="lead">Send your name, role and HPCSA registration (for clinicians). Please don't send CVs with ID numbers or health details.</p></div>
+        <form class="plinth" id="careers-form" novalidate style="display:grid;gap:16px">
+          <div class="field"><label for="c-name">Full name</label><input class="input" id="c-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="c-email">Email</label><input class="input" id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-role">Role</label><select class="select input" id="c-role" name="role"><option>Locum physiotherapist</option><option>Front desk / reception</option><option>Student observation</option></select></div>
+          <label class="check"><input type="checkbox" name="consent" required><span>I agree that the practice may keep these details for recruitment, as set out in the <a href="popia.html" style="text-decoration:underline">POPIA notice</a>.</span></label>
+          <button class="btn" type="submit">Send my details</button>
+          <p class="form-note" id="c-out" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script>
+    document.getElementById("careers-form").addEventListener("submit", e => {
+      e.preventDefault(); const f = e.target, out = document.getElementById("c-out");
+      const ok = f.name.value.trim().length > 1 && /^\S+@\S+\.\S+$/.test(f.email.value);
+      f.name.setAttribute("aria-invalid", f.name.value.trim().length > 1 ? "false" : "true");
+      f.email.setAttribute("aria-invalid", /^\S+@\S+\.\S+$/.test(f.email.value) ? "false" : "true");
+      if (!ok) { out.textContent = "Please add your name and a valid email."; return; }
+      if (!f.consent.checked) { out.textContent = "Please tick the consent box."; return; }
+      AA.store.apply({ name: f.name.value.trim(), email: f.email.value.trim(), role: f.role.value, consent: true });
+      f.reset(); out.textContent = "Thank you. Your details were saved (demo: stored in this browser only).";
+    });
+  </script>
+</body>
+</html>
