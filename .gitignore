@@ -1,0 +1,8 @@
+.DS_Store
+.claude/
+node_modules/
+BRIEF.md
+.taste-skill/
+shots/
+site/.taste-skill/
+BUILD-NOTES.md

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="no-js" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book your visit | Asirah Ahmed Physiotherapy, Raslouw, Centurion</title>
+  <meta name="description" content="Book a physiotherapy visit in the rooms in Raslouw, Centurion, or at home. Choose a service, the rooms or a home visit, then a day and time.">
+  <meta name="theme-color" content="#1E5FA8">
+  <meta property="og:title" content="Book your visit | Asirah Ahmed Physiotherapy">
+  <meta property="og:description" content="Book a physiotherapy visit in the rooms in Raslouw, Centurion, or at home.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages/book.css">
+</head>
+<body data-page="book">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+
+    <!-- HERO: quiet split, photo of the rooms (no people) -->
+    <section class="bk-hero" aria-labelledby="bk-title">
+      <div class="wrap bk-hero-in">
+        <div class="bk-hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Book</span></nav>
+          <p class="eyebrow">Online booking</p>
+          <h1 class="h1" id="bk-title">Book your <em>visit</em>.</h1>
+          <p class="lead">Choose a service, the rooms or your home, then a day and time. It takes about two minutes, and the practice confirms with you on WhatsApp.</p>
+          <ul class="bk-hero-facts" aria-label="Practice details">
+            <li><span class="chip" data-open-now></span></li>
+            <li><span data-ico="clock"></span>Mon to Fri 09:00 to 17:00 · Sat 09:00 to 13:00</li>
+            <li><span data-ico="pin"></span><span id="bk-hero-addr"></span></li>
+          </ul>
+        </div>
+        <figure class="bk-hero-photo" data-photo="room" aria-hidden="true">
+          <figcaption class="bk-hero-tag"><span data-ico="house"></span>Rooms in Raslouw, or a visit at home</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BOOKING FLOW -->
+    <section class="bk-main" id="book" aria-label="Booking">
+      <div class="wrap bk-grid">
+        <div class="bk-flow" id="bk-card">
+
+          <nav class="bk-rail-wrap" aria-label="Booking steps">
+            <ol class="bk-rail" id="bk-rail">
+              <li data-s="1"><button type="button"><span class="bk-num"><b>1</b></span><span class="bk-lbl">Service</span></button></li>
+              <li data-s="2"><button type="button"><span class="bk-num"><b>2</b></span><span class="bk-lbl">Where</span></button></li>
+              <li data-s="3"><button type="button"><span class="bk-num"><b>3</b></span><span class="bk-lbl">Date &amp; time</span></button></li>
+              <li data-s="4"><button type="button"><span class="bk-num"><b>4</b></span><span class="bk-lbl">Your details</span></button></li>
+              <li data-s="5"><button type="button"><span class="bk-num"><b>5</b></span><span class="bk-lbl">Confirm</span></button></li>
+            </ol>
+            <div class="bk-meter" aria-hidden="true"><i></i></div>
+            <p class="sr-only" id="bk-stepcount" aria-live="polite"></p>
+          </nav>
+
+          <form id="bk-form" novalidate>
+            <div class="bk-errsum" role="alert" hidden></div>
+
+            <!-- 1 SERVICE -->
+            <fieldset class="bk-step" data-step="1">
+              <legend tabindex="-1"><span class="bk-kicker">Step 1 of 5</span><span class="bk-q">What would you like to book?</span></legend>
+              <div class="bk-who" role="radiogroup" aria-labelledby="who-lbl">
+                <span class="bk-who-lbl" id="who-lbl">Who is the visit for?</span>
+                <div class="bk-seg">
+                  <label><input type="radio" name="who" value="me" checked><span>Me</span></label>
+                  <label><input type="radio" name="who" value="child"><span>My child</span></label>
+                  <label><input type="radio" name="who" value="care"><span>Someone I care for</span></label>
+                </div>
+              </div>
+              <div class="bk-services" id="bk-services" role="radiogroup" aria-label="Services" aria-describedby="err-type"></div>
+              <p class="err" id="err-type" hidden>Please choose a service.</p>
+              <p class="form-note">Not sure which to choose? Start with an initial assessment. Session lengths are a guide and the practice confirms them.</p>
+            </fieldset>
+
+            <!-- 2 WHERE -->
+            <fieldset class="bk-step" data-step="2" hidden>
+              <legend tabindex="-1"><span class="bk-kicker">Step 2 of 5</span><span class="bk-q">Where would you like to be seen?</span></legend>
+              <div class="bk-places" role="radiogroup" aria-label="Place" aria-describedby="err-where">
+                <label class="bk-place" data-p="rooms"><input type="radio" name="where" value="rooms">
+                  <span class="bk-place-img" data-img="room"></span>
+                  <span class="bk-place-body"><span class="bk-place-ico" data-ico="pin"></span><b>In the rooms</b><small id="bk-addr"></small></span>
+                  <span class="bk-tick" aria-hidden="true"></span>
+                </label>
+                <label class="bk-place" data-p="home"><input type="radio" name="where" value="home">
+                  <span class="bk-place-img" data-img="lounge"></span>
+                  <span class="bk-place-body"><span class="bk-place-ico" data-ico="house"></span><b>Home visit</b><small>Asirah comes to you, in set areas around Centurion</small></span>
+                  <span class="bk-tick" aria-hidden="true"></span>
+                </label>
+              </div>
+              <p class="err" id="err-where" hidden>Please choose the rooms or a home visit.</p>
+              <p class="form-note" id="bk-where-note" hidden></p>
+              <div class="bk-home" id="bk-home" hidden>
+                <div class="field">
+                  <label for="f-suburb">Your suburb</label>
+                  <input class="input" id="f-suburb" name="suburb" list="bk-areas" autocomplete="address-level3" aria-describedby="bk-suburb-msg err-suburb">
+                  <datalist id="bk-areas"></datalist>
+                  <p class="bk-suburb-msg" id="bk-suburb-msg" aria-live="polite"></p>
+                  <p class="err" id="err-suburb" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="f-address">Street address</label>
+                  <input class="input" id="f-address" name="address" autocomplete="street-address" aria-describedby="err-address">
+                  <p class="err" id="err-address" hidden>Please add the street address for the visit.</p>
+                </div>
+                <p class="bk-areas-l"><span class="muted">Areas we visit:</span> <span id="bk-area-list"></span></p>
+              </div>
+            </fieldset>
+
+            <!-- 3 DATE & TIME -->
+            <fieldset class="bk-step" data-step="3" hidden>
+              <legend tabindex="-1"><span class="bk-kicker">Step 3 of 5</span><span class="bk-q">Choose a day and time</span></legend>
+              <div class="bk-when">
+                <div class="bk-cal" id="bk-cal"></div>
+                <div class="bk-times" id="bk-slots" aria-describedby="err-when"></div>
+              </div>
+              <p class="err" id="err-when" hidden>Please choose a day and a time.</p>
+            </fieldset>
+
+            <!-- 4 DETAILS -->
+            <fieldset class="bk-step" data-step="4" hidden>
+              <legend tabindex="-1"><span class="bk-kicker">Step 4 of 5</span><span class="bk-q">Your details</span></legend>
+              <div class="bk-fields">
+                <div class="field">
+                  <label for="f-name">Full name</label>
+                  <input class="input" id="f-name" name="name" autocomplete="name" aria-describedby="err-name" required>
+                  <p class="err" id="err-name" hidden>Please add your full name.</p>
+                </div>
+                <div class="field">
+                  <label for="f-phone">Mobile number <span class="muted">(WhatsApp if you have it)</span></label>
+                  <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="079 123 4567" aria-describedby="phone-hint err-phone" required>
+                  <span class="hint" id="phone-hint">A South African mobile number, starting 0 or +27.</span>
+                  <p class="err" id="err-phone" hidden>Please add a South African mobile number, e.g. 079 123 4567 or +27 79 123 4567.</p>
+                </div>
+                <div class="field bk-span">
+                  <label for="f-email">Email <span class="muted">(optional)</span></label>
+                  <input class="input" id="f-email" name="email" type="email" autocomplete="email" aria-describedby="err-email">
+                  <p class="err" id="err-email" hidden>That email address doesn't look right. Check it, or leave it empty.</p>
+                </div>
+              </div>
+              <div class="bk-fields bk-child" id="bk-child" hidden>
+                <div class="field"><label for="f-cname">Your child's first name</label><input class="input" id="f-cname" name="cname" autocomplete="off" aria-describedby="err-cname"><p class="err" id="err-cname" hidden>Please add your child's first name.</p></div>
+                <div class="field"><label for="f-cage">Your child's age</label><input class="input" id="f-cage" name="cage" placeholder="e.g. 8 months or 5 years" autocomplete="off" aria-describedby="err-cage"><p class="err" id="err-cage" hidden>Please add your child's age.</p></div>
+              </div>
+              <div class="bk-fields">
+                <div class="bk-yn" role="radiogroup" aria-labelledby="fv-lbl">
+                  <span class="flabel" id="fv-lbl">Is this your first visit to the practice?</span>
+                  <div class="bk-seg">
+                    <label><input type="radio" name="first" value="yes" checked><span>Yes, first visit</span></label>
+                    <label><input type="radio" name="first" value="no"><span>No, I've been before</span></label>
+                  </div>
+                </div>
+                <div class="bk-yn" role="radiogroup" aria-labelledby="ma-lbl" aria-describedby="ma-hint">
+                  <span class="flabel" id="ma-lbl">Will you claim from a medical aid?</span>
+                  <div class="bk-seg">
+                    <label><input type="radio" name="aid" value="yes"><span>Yes</span></label>
+                    <label><input type="radio" name="aid" value="no" checked><span>No</span></label>
+                  </div>
+                  <span class="hint" id="ma-hint">No scheme numbers needed now. The practice confirms how claims work.</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-notes">Anything we should know for the day? <span class="muted">(optional)</span></label>
+                <textarea class="textarea" id="f-notes" name="notes" rows="3" maxlength="200" placeholder="e.g. parking, wheelchair access, a gate code" aria-describedby="notes-hint"></textarea>
+                <span class="hint" id="notes-hint"><span id="notes-count">0</span> / 200 characters</span>
+              </div>
+              <div class="bk-checks">
+                <label class="check"><input type="checkbox" id="f-remind" name="remind" checked><span>Send me reminders 24 hours and 2 hours before (time and place only).</span></label>
+                <label class="check"><input type="checkbox" id="f-consent" name="consent" aria-describedby="err-consent" required><span>I agree that Asirah Ahmed Physiotherapy may store and use these details to arrange my visit, as set out in the <a href="popia.html" class="u">POPIA notice</a>.</span></label>
+                <p class="err" id="err-consent" hidden>Please tick to give consent, so the practice can arrange your visit.</p>
+              </div>
+            </fieldset>
+
+            <!-- 5 CONFIRM -->
+            <fieldset class="bk-step" data-step="5" hidden>
+              <legend tabindex="-1"><span class="bk-kicker">Step 5 of 5</span><span class="bk-q">Check and confirm</span></legend>
+              <div class="bk-review" id="bk-review"></div>
+              <p class="form-note bk-demo-note"><span data-ico="info"></span>Demo site: bookings made here are sample data only and stay in this browser.</p>
+            </fieldset>
+
+            <div class="bk-nav">
+              <button type="button" class="btn btn-ghost" id="bk-back" hidden><span data-ico="chevronl"></span>Back</button>
+              <button type="submit" class="btn" id="bk-next">Continue<span data-ico="arrow"></span></button>
+            </div>
+          </form>
+
+          <!-- SUCCESS -->
+          <div class="bk-done" id="bk-done" hidden tabindex="-1" aria-labelledby="bk-done-t">
+            <svg class="bk-check" viewBox="0 0 120 120" aria-hidden="true"><circle class="bk-check-bg" cx="60" cy="60" r="52"/><circle class="bk-check-ring" cx="60" cy="60" r="52" pathLength="1"/><path d="M38 62 L53 77 L84 45" pathLength="1"/></svg>
+            <p class="bk-kicker">Booking received</p>
+            <h2 class="bk-done-h" id="bk-done-t">Your visit is <em>booked</em>.</h2>
+            <p class="bk-done-lead">The practice will confirm with you on WhatsApp. Keep your reference handy to move or cancel.</p>
+            <div class="bk-ref"><span>Reference</span><b class="mono" id="bk-ref"></b><button type="button" class="bk-copy" id="bk-copy" aria-label="Copy reference"><span data-ico="clipboard"></span>Copy</button></div>
+            <dl class="bk-summary" id="bk-summary"></dl>
+            <div class="bk-done-actions">
+              <button type="button" class="btn btn-teal" id="bk-ics"><span data-ico="calendar"></span>Add to calendar</button>
+              <a class="btn btn-ghost" id="bk-wa-confirm" target="_blank" rel="noopener"><span data-ico="whatsapp"></span>Confirm on WhatsApp</a>
+              <button type="button" class="btn btn-ghost" id="bk-manage-btn"><span data-ico="settings"></span>Manage booking</button>
+            </div>
+            <p class="form-note">The WhatsApp message carries the day, time and place only. <button type="button" class="bk-linkbtn" id="bk-again">Book another visit</button></p>
+            <p class="form-note bk-demo-note"><span data-ico="info"></span>Sample data, demo only. No real appointment has been made.</p>
+          </div>
+        </div>
+
+        <!-- LIVE SUMMARY -->
+        <aside class="bk-aside" id="bk-aside" aria-label="Your booking summary">
+          <div class="bk-sum" id="bk-sum">
+            <div class="bk-sum-head">
+              <p class="bk-kicker">Your visit</p>
+              <button type="button" class="bk-sum-close" id="bk-sum-close" aria-label="Close summary"><span data-ico="x"></span></button>
+            </div>
+            <div class="bk-sum-svc" id="bk-sum-svc"></div>
+            <ul class="bk-sum-list" id="bk-sum-list"></ul>
+            <div class="bk-sum-prog">
+              <div class="bk-sum-meter" aria-hidden="true"><i></i></div>
+              <p id="bk-sum-count">0 of 5 steps done</p>
+            </div>
+          </div>
+          <div class="bk-help">
+            <span class="bk-help-ico" data-ico="whatsapp"></span>
+            <div>
+              <b>Rather ask first?</b>
+              <p>WhatsApp <span class="mono">079 179 9676</span> and the practice will help you choose.</p>
+              <a class="link-arrow" id="bk-wa" target="_blank" rel="noopener">WhatsApp the practice <span data-ico="arrow"></span></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- phone: summary bar -->
+      <div class="bk-mbar" id="bk-mbar">
+        <button type="button" class="bk-mbar-btn" id="bk-mbar-btn" aria-expanded="false" aria-controls="bk-sum">
+          <span class="bk-mbar-ring" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15" pathLength="100"/></svg><b id="bk-mbar-n">1</b></span>
+          <span class="bk-mbar-txt"><small id="bk-mbar-k">Step 1 of 5</small><b id="bk-mbar-t">Choose a service</b></span>
+          <span class="bk-mbar-chev" data-ico="chevron"></span>
+        </button>
+      </div>
+      <div class="bk-scrim" id="bk-scrim" hidden></div>
+    </section>
+
+    <!-- MESSAGE PREVIEW (after booking) -->
+    <section class="section-tight bk-preview" id="bk-preview" hidden aria-labelledby="pv-t">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Preview</p>
+          <h2 class="h2" id="pv-t">What you'll <em>receive</em></h2>
+          <p class="lead">A preview of the confirmation email and WhatsApp message. They carry the time and place only, never health details.</p>
+        </div>
+        <div class="grid g2 pv-grid">
+          <article class="pv-mail" aria-label="Email preview" id="pv-mail"></article>
+          <article class="pv-phone" aria-label="WhatsApp preview"><div class="pv-screen" id="pv-wa"></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT TO BRING -->
+    <section class="section-tight bk-bring" aria-labelledby="bring-t">
+      <div class="wrap">
+        <div class="bk-bring-head">
+          <p class="eyebrow">Before you come</p>
+          <h2 class="h2" id="bring-t">What to <em>bring</em></h2>
+        </div>
+        <ul class="bring-list" id="bring-list">
+          <li><span class="ico-badge" data-ico="shoe"></span><b>Comfortable clothes</b><span>Something you can move in easily.</span></li>
+          <li><span class="ico-badge" data-ico="doc"></span><b>Scans and letters</b><span>Any scans, reports or referral letters you have.</span></li>
+          <li><span class="ico-badge" data-ico="plan"></span><b>Your medication list</b><span>Names and doses, written down.</span></li>
+          <li><span class="ico-badge" data-ico="shield"></span><b>Medical aid details</b><span>If you plan to claim. The practice confirms how this works.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MANAGE A BOOKING -->
+    <section class="section-tight bk-manage" id="manage" aria-labelledby="mg-t">
+      <div class="wrap">
+        <div class="bm-card">
+          <div class="bm-head">
+            <p class="eyebrow">Manage</p>
+            <h2 class="h3" id="mg-t">Move or cancel a booking</h2>
+            <p class="muted">Enter the reference from your confirmation (it looks like <span class="mono">AA-7K2QX</span>).</p>
+          </div>
+          <form class="mg-find" id="mg-find" novalidate>
+            <div class="field">
+              <label for="mg-ref">Booking reference</label>
+              <input class="input mono" id="mg-ref" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="mg-err">
+            </div>
+            <button class="btn btn-teal" type="submit">Find booking</button>
+          </form>
+          <p class="err" id="mg-err" role="alert" hidden></p>
+          <div class="mg-result" id="mg-result" hidden></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages/book.js"></script>
+</body>
+</html>

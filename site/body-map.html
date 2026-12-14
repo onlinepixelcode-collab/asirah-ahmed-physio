@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="no-js" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Body Map: where does it bother you? | Asirah Ahmed Physiotherapy, Raslouw, Centurion</title>
+  <meta name="description" content="Choose an area of the body to see, in general terms, common reasons it can hurt, what a physio session looks like, which service fits and when to seek emergency care.">
+  <meta name="theme-color" content="#1E5FA8">
+  <meta property="og:title" content="Body Map | Asirah Ahmed Physiotherapy">
+  <meta property="og:description" content="Choose an area of the body to see how physiotherapy may help. General information, not a diagnosis.">
+  <meta property="og:image" content="assets/img/og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages/body-map.css">
+</head>
+<body data-page="body-map">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+
+    <!-- HERO + PICKER -->
+    <section class="bm-hero" aria-labelledby="bm-title">
+      <div class="wrap">
+        <div class="bm-head">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Body Map</span></nav>
+          <span class="tape">Body Map</span>
+          <h1 class="h1" id="bm-title">Where does it <em>bother</em> you?</h1>
+          <p class="lead">Tap the area on the figure, or pick it from the list. You'll see common reasons, what a session looks like and which service fits.</p>
+          <div class="disclaimer bm-disc" role="note"><span data-ico="shield"></span><span><b>General information, not a diagnosis.</b> Book an assessment.</span></div>
+        </div>
+
+        <div class="bm-tool" id="bm-tool">
+          <!-- picker -->
+          <div class="bm-picker" id="bm-picker">
+            <div class="bm-pick-top">
+              <div class="bm-seg" role="group" aria-label="View">
+                <button type="button" class="bm-seg-b" data-view="front" aria-pressed="true">Front</button>
+                <button type="button" class="bm-seg-b" data-view="back" aria-pressed="false">Back</button>
+              </div>
+              <span class="bm-view-tag" id="bm-view-tag" aria-hidden="true">Front view</span>
+            </div>
+            <div class="bm-stage">
+              <div class="bm-fig" id="bm-fig" data-view="front">
+                <svg class="bm-svg" id="bm-svg" viewBox="0 0 200 440" aria-hidden="true" focusable="false"></svg>
+                <div class="bm-hots" id="bm-hots" role="group" aria-label="Areas of the body, front view" aria-describedby="bm-hint"></div>
+                <span class="bm-tip" id="bm-tip" aria-hidden="true"></span>
+              </div>
+            </div>
+            <p class="bm-hint" id="bm-hint">Hover or tab to an area to see its name. Use the arrow keys to move between areas.</p>
+            <div class="bm-list-wrap">
+              <h2 class="bm-list-t" id="bm-list-t">Or choose from the list</h2>
+              <div class="bm-list" id="bm-list" role="group" aria-labelledby="bm-list-t"></div>
+            </div>
+          </div>
+
+          <!-- result -->
+          <div class="bm-panel" id="bm-panel" tabindex="-1">
+            <div class="bm-intro" id="bm-intro">
+              <span class="ico-badge" data-ico="pin"></span>
+              <h2 class="h3">Choose an area to start</h2>
+              <p>Pick the place that bothers you most. For each area you'll see:</p>
+              <ul class="bm-intro-list">
+                <li><span data-ico="info"></span>Common, everyday reasons it can hurt</li>
+                <li><span data-ico="clipboard"></span>What a first session looks like</li>
+                <li><span data-ico="calendar"></span>The service that fits, and a booking link</li>
+                <li><span data-ico="alert"></span>Signs that need emergency care</li>
+              </ul>
+            </div>
+            <div class="bm-result" id="bm-result" hidden></div>
+          </div>
+        </div>
+        <p class="sr-only" id="bm-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section-tight bm-how" aria-labelledby="how-t">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="deg-num">045°</p>
+          <h2 class="h2" id="how-t">Three steps to a <em>plan</em></h2>
+        </div>
+        <div class="bm-how-wrap">
+          <svg class="bm-how-line mline" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 40 C 200 0 300 80 600 40 S 1000 0 1200 40"/></svg>
+          <ol class="bm-how-list" id="bm-how">
+            <li class="plinth"><span class="ico-badge" data-ico="pin"></span><h3 class="h4">Choose an area</h3><p>On the figure, front or back, or from the list.</p></li>
+            <li class="plinth tape-top"><span class="ico-badge" data-ico="sliders"></span><h3 class="h4">Say how it feels</h3><p>A quick 0 to 10 slider and a few safety checks.</p></li>
+            <li class="plinth"><span class="ico-badge" data-ico="calendar"></span><h3 class="h4">Book an assessment</h3><p>Asirah looks at how you move and builds a plan with you.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-tight bm-cta" aria-labelledby="cta-t">
+      <div class="wrap">
+        <div class="bm-cta-card glass">
+          <div class="band b bm-band" aria-hidden="true"><i></i></div>
+          <h2 class="h2" id="cta-t">Not sure where it <em>starts</em>?</h2>
+          <p class="lead">That's what an assessment is for. You don't need to be injured to benefit from physiotherapy.</p>
+          <div class="row"><a class="btn" href="book.html?type=initial"><span data-ico="calendar"></span>Book an assessment</a><a class="btn btn-ghost" id="bm-wa" target="_blank" rel="noopener"><span data-ico="whatsapp"></span>WhatsApp</a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages/body-map.js"></script>
+</body>
+</html>

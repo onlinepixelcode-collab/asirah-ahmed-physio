@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /asirahahmed/portal.html
+Disallow: /asirahahmed/workspace.html
+Sitemap: https://demo.pixelcode.co.za/asirahahmed/sitemap.xml

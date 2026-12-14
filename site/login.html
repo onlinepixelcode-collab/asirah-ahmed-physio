@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="no-js" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sign in | Asirah Ahmed Physiotherapy, Raslouw, Centurion</title>
+  <meta name="description" content="Sign in to My Recovery, your home programme, sessions and messages with Asirah Ahmed Physiotherapy.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1E5FA8">
+  <meta property="og:title" content="Sign in | Asirah Ahmed Physiotherapy">
+  <meta property="og:description" content="Sign in to your recovery space.">
+  <meta property="og:image" content="assets/img/og.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/pages/portal.css">
+  <script>
+    /* ?demo=patient|owner|locum|reception signs in a demo role and jumps straight in (client demos, screenshots).
+       Optional &next=workspace.html#patients (local pages only). Runs before paint. */
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search), r = q.get("demo");
+        if (!r) return;
+        document.documentElement.setAttribute("data-demo-jump", r);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="login" data-bare data-no-assistant data-no-gonio data-no-mbar data-no-lenis>
+  <a class="skip" href="#signin">Skip to sign in</a>
+  <main id="main" class="login">
+    <section class="login-art" aria-label="My Recovery">
+      <div class="visual login-visual" data-visual="login-hero" data-photo="room" role="img" aria-label="A quiet treatment room"><span class="v-glow" aria-hidden="true"></span></div><div class="login-veil" aria-hidden="true"></div>
+      <div class="login-art-top">
+        <a class="brand" href="index.html" aria-label="Back to the Asirah Ahmed Physiotherapy website"><span class="mono-slot"></span><span class="word"><b>ASIRAH AHMED</b><small>PHYSIOTHERAPY</small></span></a>
+      </div>
+      <div class="float-chip lc-ready"><i>✓</i>Your plan is ready</div>
+      <div class="float-chip lc-2"><i class="mono">92°</i>Knee flexion this week</div>
+      <div class="login-art-copy">
+        <span class="tape teal">My Recovery</span>
+        <h2 class="h2">Your home programme, <em>always</em> with you.</h2>
+        <p>Today's exercises, your sessions and notes from Asirah, in one private space.</p>
+      </div>
+    </section>
+
+    <section class="login-panel" id="signin">
+      <div class="login-top"><a class="link-back" href="index.html">← Website</a><span class="lt-right"><span class="theme-slot"></span></span></div>
+      <div class="login-box">
+        <span class="login-mono" aria-hidden="true"></span>
+        <h1 class="h2">Welcome back</h1>
+        <p class="muted">Sign in to your recovery space</p>
+
+        <form id="f-pass" class="login-form" novalidate>
+          <div class="field"><label for="em">Email</label><input class="input" id="em" type="email" autocomplete="username" inputmode="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="pw">Password</label>
+            <div class="pw-wrap"><input class="input" id="pw" type="password" autocomplete="current-password" required><button type="button" class="pw-eye" aria-label="Show password" aria-pressed="false"></button></div></div>
+          <div class="login-row"><label class="check"><input type="checkbox" id="remember" checked> Remember me</label><button type="button" class="btn-link" id="forgot">Forgot password?</button></div>
+          <p class="err" id="err" role="alert" hidden></p>
+          <button class="btn btn-block" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+
+        <form id="f-otp" class="login-form" novalidate hidden>
+          <p class="otp-note"><span class="tape flat">Demo</span> In the live version a 6-digit code is sent to your WhatsApp. Here, enter the demo email and any 6 digits.</p>
+          <div class="field"><label for="otp-em">Email or mobile number</label><input class="input" id="otp-em" type="text" autocomplete="username" value="patient@aa.demo"></div>
+          <fieldset class="otp-field"><legend class="flabel">6-digit code</legend>
+            <div class="otp" role="group">
+              <input class="input mono" inputmode="numeric" maxlength="1" aria-label="Digit 1" autocomplete="one-time-code"><input class="input mono" inputmode="numeric" maxlength="1" aria-label="Digit 2"><input class="input mono" inputmode="numeric" maxlength="1" aria-label="Digit 3"><input class="input mono" inputmode="numeric" maxlength="1" aria-label="Digit 4"><input class="input mono" inputmode="numeric" maxlength="1" aria-label="Digit 5"><input class="input mono" inputmode="numeric" maxlength="1" aria-label="Digit 6">
+            </div></fieldset>
+          <p class="err" id="otp-err" role="alert" hidden></p>
+          <button class="btn btn-block btn-teal" type="submit">Verify and sign in <span aria-hidden="true">→</span></button>
+          <button type="button" class="btn-link" id="otp-back">← Use email and password</button>
+        </form>
+
+        <div class="or"><span>or</span></div>
+        <div class="alt-sign">
+          <button class="btn btn-ghost btn-block" type="button" id="google"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.5c2.1-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.2-2.7l-3.5-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.2a11 11 0 0 0 0 9.9l3.6-2.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.1-3.1A11 11 0 0 0 2.2 7.1l3.6 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Continue with Google</button>
+          <button class="btn btn-ghost btn-block" type="button" id="otp-open"><span class="wa-ico"></span>Use a one-time code on WhatsApp</button>
+        </div>
+        <p class="newp">New patient? <a href="book.html">Request access</a> by booking your first assessment.</p>
+
+        <aside class="demo-card pcard" aria-labelledby="demo-h">
+          <div class="demo-h"><h2 id="demo-h" class="h4">Demo sign-ins</h2><span class="pill-sample">Sample data, demo only</span></div>
+          <p class="form-note">One click signs you in as a sample role. All patients are fictional.</p>
+          <div class="demo-btns">
+            <button type="button" data-role="patient"><b>Patient</b><small>Adult knee + child profile</small></button>
+            <button type="button" data-role="owner"><b>Asirah</b><small>Owner, full workspace</small></button>
+            <button type="button" data-role="locum"><b>Locum</b><small>Clinical, limited</small></button>
+            <button type="button" data-role="admin"><b>Reception</b><small>Bookings &amp; calendar</small></button>
+          </div>
+          <p class="form-note">Or type <span class="mono">patient@aa.demo</span> / <span class="mono">move2026</span>. Tip: open the patient and Asirah in two tabs to see live updates.</p>
+        </aside>
+      </div>
+      <p class="login-foot">Your health information is protected under POPIA. <a href="popia.html">POPIA notice</a> · Emergencies: <b class="mono">10177</b> / <b class="mono">112</b></p>
+    </section>
+  </main>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script>
+  (function () {
+    var A = window.AA, S = A.store;
+    var dest = function (u) { return u.role === "patient" ? "portal.html" : "workspace.html"; };
+    function go(u, next) {
+      try { sessionStorage.setItem("aa-tab-user", u.id); } catch (e) {} /* per-tab identity for two-tab demos */
+      var safe = /^(portal|workspace)\.html(#[\w\/-]*)?$/;
+      location.replace(next && safe.test(next) ? next : dest(u));
+    }
+    /* ?demo= handler */
+    var q = new URLSearchParams(location.search), demo = q.get("demo");
+    if (demo) {
+      var role = { patient: "patient", owner: "owner", asirah: "owner", locum: "locum", reception: "admin", admin: "admin" }[demo.toLowerCase()];
+      if (role) { var u0 = S.loginAs(role); go(u0, q.get("next")); return; }
+    }
+    /* already signed in */
+    var cur = S.session();
+    if (cur && !q.has("switch")) {
+      var b = document.createElement("p"); b.className = "already";
+      b.innerHTML = "You're signed in as <b>" + A.esc(cur.name) + "</b>. <a href='" + dest(cur) + "'>Continue →</a>";
+      A.$(".login-box h1").before(b);
+    }
+
+    A.$(".mono-slot").innerHTML = A.monogram();
+    A.$(".login-mono").innerHTML = A.monogram();
+    A.$(".wa-ico").innerHTML = A.icon("whatsapp");
+    A.$(".theme-slot").innerHTML = '<button class="theme-toggle" type="button" aria-label="Switch theme"><svg viewBox="0 0 28 28"><g class="pose pose-day"><circle cx="14" cy="5" r="2.4"/><path d="M14 8.5v9M7 3.5l7 6 7-6M14 17.5l-3.5 7.5M14 17.5l3.5 7.5"/></g><g class="pose pose-night"><circle cx="20.5" cy="16.5" r="2.3"/><path d="M4 23h20M18.5 18.5c-4 0-8-1-10.5-4.5M8 14c-1.6 2.5-1.6 6 .5 9M18 19.5l4 3.5"/><path d="M5 8c1.5-1 3-1 4 .5" opacity=".6"/></g></svg></button>';
+    A.$(".theme-toggle").addEventListener("click", function () { A.setTheme(document.documentElement.getAttribute("data-theme") === "night" ? "day" : "night", true); });
+
+    /* show / hide password */
+    var pw = A.$("#pw"), eye = A.$(".pw-eye");
+    var setEye = function (show) { pw.type = show ? "text" : "password"; eye.innerHTML = A.icon(show ? "eyeoff" : "eye"); eye.setAttribute("aria-label", show ? "Hide password" : "Show password"); eye.setAttribute("aria-pressed", show); };
+    setEye(false); eye.addEventListener("click", function () { setEye(pw.type === "password"); });
+
+    /* email + password */
+    A.$("#f-pass").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var em = A.$("#em"), err = A.$("#err");
+      if (!/^\S+@\S+\.\S+$/.test(em.value)) { em.setAttribute("aria-invalid", "true"); err.textContent = "Please enter a valid email address."; err.hidden = false; em.focus(); return; }
+      if (!pw.value) { pw.setAttribute("aria-invalid", "true"); err.textContent = "Please enter your password."; err.hidden = false; pw.focus(); return; }
+      em.removeAttribute("aria-invalid"); pw.removeAttribute("aria-invalid");
+      var r = S.login(em.value, pw.value);
+      if (!r.ok) { err.textContent = r.error; err.hidden = false; return; }
+      go(r.user);
+    });
+    A.$("#forgot").addEventListener("click", function () { A.toast("Demo: in the live version a secure reset link is emailed to you. Use the demo sign-ins below.", 4200); });
+    A.$("#google").addEventListener("click", function () { A.toast("Google sign-in is switched on in the live version. In this demo, use the demo sign-ins below.", 4200); });
+
+    /* WhatsApp OTP (demo) */
+    var fp = A.$("#f-pass"), fo = A.$("#f-otp"), digits = A.$$(".otp input");
+    A.$("#otp-open").addEventListener("click", function () { fp.hidden = true; fo.hidden = false; A.$("#otp-open").hidden = true; A.toast("Demo: a code would now be sent to your WhatsApp."); digits[0].focus(); });
+    A.$("#otp-back").addEventListener("click", function () { fo.hidden = true; fp.hidden = false; A.$("#otp-open").hidden = false; A.$("#em").focus(); });
+    digits.forEach(function (d, i) {
+      d.addEventListener("input", function () { d.value = d.value.replace(/\D/g, "").slice(-1); if (d.value && digits[i + 1]) digits[i + 1].focus(); });
+      d.addEventListener("keydown", function (e) { if (e.key === "Backspace" && !d.value && digits[i - 1]) digits[i - 1].focus(); });
+      d.addEventListener("paste", function (e) { var t = (e.clipboardData.getData("text") || "").replace(/\D/g, "").slice(0, 6); if (t.length) { e.preventDefault(); digits.forEach(function (x, k) { x.value = t[k] || ""; }); (digits[t.length] || digits[5]).focus(); } });
+    });
+    fo.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var code = digits.map(function (d) { return d.value; }).join(""), err = A.$("#otp-err");
+      var who = A.$("#otp-em").value.trim().toLowerCase();
+      if (code.length !== 6) { err.textContent = "Enter all 6 digits."; err.hidden = false; return; }
+      if (who !== "patient@aa.demo") { err.textContent = "In this demo, the one-time code works for patient@aa.demo."; err.hidden = false; return; }
+      go(S.loginAs("patient"));
+    });
+
+    /* demo buttons */
+    A.$$(".demo-btns button").forEach(function (b) { b.addEventListener("click", function () { go(S.loginAs(b.dataset.role)); }); });
+
+    /* entrance */
+    if (!A.reduced && window.gsap) {
+      gsap.from(".login-box > *", { y: 16, opacity: 0, duration: .9, ease: "power2.out", stagger: .06, clearProps: "all" });
+      gsap.from(".login-art .float-chip", { y: 20, opacity: 0, duration: 1.1, ease: "power2.out", stagger: .25, delay: .5 });
+      gsap.from(".login-art-copy", { y: 24, opacity: 0, duration: 1.2, ease: "power2.out", delay: .3 });
+    }
+  })();
+  </script>
+</body>
+</html>
